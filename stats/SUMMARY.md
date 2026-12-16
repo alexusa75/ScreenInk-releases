@@ -1,6 +1,6 @@
 # ScreenInk download statistics
 
-Generated 2026-12-16 00:22 UTC. 
+Generated 2026-12-16 15:23 UTC. 
 Updated daily by `.github/workflows/stats.yml`.
 
 > **Traffic collection is currently refused.** GitHub's traffic endpoints need a token
