@@ -1,6 +1,6 @@
 # ScreenInk download statistics
 
-Generated 2026-12-19 10:02 UTC. 
+Generated 2026-12-20 10:08 UTC. 
 Updated daily by `.github/workflows/stats.yml`.
 
 > **Traffic collection is currently refused.** GitHub's traffic endpoints need a token
@@ -10,7 +10,7 @@ Updated daily by `.github/workflows/stats.yml`.
 
 ## Downloads
 
-**16 downloads** in total, as of 2026-12-19.
+**16 downloads** in total, as of 2026-12-20.
 
 | Release | Published | Downloads |
 |---|---|---|
@@ -126,6 +126,7 @@ Updated daily by `.github/workflows/stats.yml`.
 | 2026-12-17 | +0 |
 | 2026-12-18 | +0 |
 | 2026-12-19 | +1 |
+| 2026-12-20 | +0 |
 
 _A negative number means a release was deleted. Deleting a release destroys its download count permanently, so don't._
 
